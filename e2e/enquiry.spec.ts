@@ -6,10 +6,8 @@ test("visitor enquiry reaches the admin inbox; bot submissions don't", async ({ 
   const name = `Parent ${tag}`;
   const botName = `Bot ${tag}`;
 
-  // Landing page links to the form.
-  await page.goto("/");
-  await page.getByRole("link", { name: "Admission enquiry" }).click();
-  await expect(page).toHaveURL(/\/enquiry$/);
+  // Not linked from the Phase 1 public site (WhatsApp/Call stand-ins); the form returns in Phase 4.
+  await page.goto("/enquiry");
 
   await page.getByLabel("Parent or student name").fill(name);
   await page.getByLabel("Mobile number").fill("12345");

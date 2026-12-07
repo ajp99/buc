@@ -370,5 +370,227 @@
       "fees": "monthly fees",
       "enquiry": "enquiry"
     }
+  },
+  "site": {
+    "nav": {
+      "main": "Main",
+      "home": "Home",
+      "about": "About",
+      "aboutUs": "About us",
+      "gallery": "Gallery",
+      "careers": "Careers",
+      "courses": "Courses",
+      "allCourses": "All courses",
+      "std": "Std {n}",
+      "admissions": "Admissions",
+      "howToJoin": "How to join",
+      "faq": "FAQ",
+      "resources": "Free resources",
+      "notices": "Notices",
+      "contact": "Contact",
+      "privacy": "Privacy",
+      "terms": "Terms",
+      "openMenu": "Open menu",
+      "closeMenu": "Close menu",
+      "menu": "Menu"
+    },
+    "cta": {
+      "bookDemo": "Book free demo",
+      "bookDemoShort": "Book demo",
+      "whatsapp": "WhatsApp us",
+      "call": "Call us",
+      "orCall": "or call {phone}",
+      "learnMore": "Learn more",
+      "viewAll": "View all",
+      "backToTop": "Back to top",
+      "floatingWhatsapp": "Chat on WhatsApp"
+    },
+    "demo": {
+      "title": "Book a free demo class",
+      "text": "Message us on WhatsApp or call — we'll fix a time that suits your child.",
+      "bandTitle": "Try a class before you join",
+      "bandText": "The first demo class is free. Message or call us to book a slot."
+    },
+    "login": {
+      "button": "Login",
+      "soonTitle": "Student app coming soon",
+      "soonText": "Students and parents will soon log in here to see homework, quizzes, notes and fees. Until then, please contact us on WhatsApp."
+    },
+    "common": {
+      "close": "Close",
+      "photoSoon": "Photo coming soon",
+      "placeholder": "Placeholder"
+    },
+    "breadcrumb": "Breadcrumb",
+    "footer": {
+      "contact": "Contact",
+      "hours": "Class hours",
+      "follow": "Follow us",
+      "rights": "© {year} {name}. All rights reserved.",
+      "privacyNote": "We keep student details private and use them only to run our classes.",
+      "directions": "Get directions"
+    },
+    "home": {
+      "statsLabel": "Our numbers",
+      "coursesEyebrow": "Courses",
+      "coursesTitle": "Classes for Std 5 to 10",
+      "whyEyebrow": "Why us",
+      "whyTitle": "Why parents choose us",
+      "noticesTitle": "Latest notices",
+      "testimonialsTitle": "What parents say",
+      "videoTitle": "See our classroom",
+      "videoPlay": "Play video",
+      "galleryTitle": "Life at our classes",
+      "resourcesTitle": "Free study material",
+      "resourcesText": "Worksheets, notes and sample papers you can open for free.",
+      "trust": "Std 5–10 · Small batches · Free demo class",
+      "noticesAside": "Admissions, holidays and events — all in one place.",
+      "galleryOpen": "Open the gallery"
+    },
+    "testimonials": {
+      "prev": "Previous review",
+      "next": "Next review",
+      "stars": "{n} out of 5 stars",
+      "parentOf": "parent of Std {n}",
+      "goTo": "Go to review {n} of {total}"
+    },
+    "about": {
+      "title": "About us",
+      "intro": "The teacher, the team and the ideas behind our classes.",
+      "teacherTitle": "Meet your teacher",
+      "valuesTitle": "What we believe in",
+      "teamTitle": "Our team"
+    },
+    "courses": {
+      "title": "Courses",
+      "intro": "One batch for every standard from 5 to 10.",
+      "board": "Board",
+      "subjects": "Subjects",
+      "getTitle": "What students get",
+      "stdIntro": "Subjects, board and what your child gets in Std {n}.",
+      "otherStd": "Other standards"
+    },
+    "admissions": {
+      "title": "Admissions",
+      "intro": "How to join, admission status and our policies.",
+      "stepsTitle": "How to join",
+      "statusTitle": "Admission status · {year}",
+      "policiesTitle": "Policies",
+      "step": "Step {n}",
+      "status": {
+        "open": "Admissions open",
+        "few": "Few seats left",
+        "closed": "Closed"
+      }
+    },
+    "faq": {
+      "title": "Frequently asked questions",
+      "intro": "Quick answers about admission, classes, fees and the student app.",
+      "search": "Search questions",
+      "topics": "Topics",
+      "all": "All",
+      "topic": {
+        "admission": "Admission",
+        "classes": "Classes",
+        "fees": "Fees",
+        "app": "App & Login"
+      },
+      "none": "No questions match your search.",
+      "stillTitle": "Still have questions?",
+      "stillText": "Message us on WhatsApp — we usually reply the same day."
+    },
+    "resources": {
+      "title": "Free resources",
+      "intro": "Worksheets, notes and sample papers shared by our teachers.",
+      "allStd": "All standards",
+      "allSubjects": "All subjects",
+      "filterStd": "Filter by standard",
+      "filterSubject": "Filter by subject",
+      "open": "Open",
+      "soon": "Link coming soon",
+      "none": "Nothing here yet for this filter.",
+      "type": {
+        "worksheet": "Worksheet",
+        "notes": "Notes",
+        "sample": "Sample paper"
+      }
+    },
+    "notices": {
+      "title": "Notices",
+      "intro": "Admissions, holidays and events at our classes.",
+      "pinned": "Pinned",
+      "none": "No notices right now.",
+      "tag": {
+        "admissions": "Admissions",
+        "holiday": "Holiday",
+        "event": "Event"
+      }
+    },
+    "gallery": {
+      "title": "Gallery",
+      "intro": "Moments from our classroom, events and celebrations.",
+      "albums": "Albums",
+      "all": "All",
+      "album": {
+        "classroom": "Classroom",
+        "events": "Events",
+        "celebrations": "Celebrations"
+      },
+      "open": "Open photo {n}",
+      "prev": "Previous photo",
+      "next": "Next photo",
+      "counter": "{n} of {total}",
+      "none": "No photos in this album yet."
+    },
+    "careers": {
+      "title": "Careers",
+      "intro": "We're always looking for passionate educators.",
+      "applyTitle": "Apply to teach with us",
+      "applyText": "Send us a WhatsApp message with the subjects and standards you can teach, then share your CV in the same chat. You can also call us.",
+      "apply": "Apply on WhatsApp"
+    },
+    "contact": {
+      "title": "Contact us",
+      "intro": "Call, WhatsApp or visit us — we're happy to help.",
+      "call": "Call",
+      "whatsapp": "WhatsApp",
+      "email": "Email",
+      "emailSoon": "[Placeholder] Email address",
+      "address": "Address",
+      "mapTitle": "Find us",
+      "mapSoon": "[Placeholder] Map will appear here",
+      "mapFrame": "Map showing our location",
+      "hoursTitle": "Class hours",
+      "days": "Days",
+      "time": "Time",
+      "writeTitle": "Send us a message",
+      "writeText": "Ask anything about classes, fees or a demo — on WhatsApp or by phone."
+    },
+    "privacy": {
+      "title": "Privacy policy",
+      "intro": "How we collect, use and protect your information."
+    },
+    "terms": {
+      "title": "Terms & conditions",
+      "intro": "The rules for joining and attending our classes."
+    },
+    "legal": {
+      "draft": "Draft — to be reviewed by a lawyer before final use.",
+      "updated": "Last updated: {date}",
+      "operator": "Operated by {business} ({owner}), {city}."
+    },
+    "errors": {
+      "notFoundTitle": "Page not found",
+      "notFoundText": "The page you're looking for doesn't exist or has moved.",
+      "goHome": "Go to home page",
+      "errorTitle": "Something went wrong",
+      "errorText": "Please try again. If it keeps happening, message us on WhatsApp.",
+      "retry": "Try again"
+    },
+    "cursor": {
+      "view": "View",
+      "play": "Play",
+      "swipe": "Swipe"
+    }
   }
 }

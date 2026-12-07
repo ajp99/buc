@@ -29,21 +29,13 @@ test("co-teacher lands on /staff and cannot open admin", async ({ page }) => {
   await logout(page);
 });
 
-test("std 6 student gets the junior theme and bottom tabs", async ({ page }) => {
+test("student gets bottom tabs and cannot open staff pages", async ({ page }) => {
   await login(page, "+91 90000 00006", DEV_PASSWORD);
   await expect(page).toHaveURL(/\/app$/);
   await expect(page.getByRole("heading", { name: "Welcome, Asha Verma" })).toBeVisible();
-  await expect(page.locator(".theme-junior")).toHaveCount(1);
   await expect(page.getByRole("link", { name: "More" })).toBeVisible();
   await page.goto("/staff");
   await expect(page).toHaveURL(/\/app$/);
-  await logout(page);
-});
-
-test("std 9 student gets the academic theme", async ({ page }) => {
-  await login(page, "9000000009", DEV_PASSWORD);
-  await expect(page).toHaveURL(/\/app$/);
-  await expect(page.locator(".theme-junior")).toHaveCount(0);
   await logout(page);
 });
 

@@ -3,7 +3,6 @@ import { Button } from "@/components/ui/button";
 import { requireRole, getCurrentStudent } from "@/lib/auth/session";
 import { signOut } from "@/lib/actions/auth";
 import { getT } from "@/lib/i18n-server";
-import { cn } from "@/lib/utils";
 
 export default async function StudentLayout({ children }: { children: React.ReactNode }) {
   await requireRole("student");
@@ -21,10 +20,8 @@ export default async function StudentLayout({ children }: { children: React.Reac
     );
   }
 
-  const junior = student.batch.standard < 8;
-
   return (
-    <div className={cn(junior && "theme-junior")}>
+    <div>
       <AppShell
         root="/app"
         userLabel={`${student.full_name} · ${student.batch.name}`}

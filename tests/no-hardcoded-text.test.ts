@@ -3,9 +3,10 @@ import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 
 // UI strings must go through t(). This catches literal English in JSX text and
-// in user-visible attributes. shadcn primitives in components/ui are exempt.
+// in user-visible attributes. shadcn primitives in components/ui and the internal
+// /dev style guide (hidden when SITE_MODE=public) are exempt.
 const ROOTS = ["app", "components"];
-const SKIP_DIRS = new Set(["ui"]);
+const SKIP_DIRS = new Set(["ui", "dev"]);
 const ALLOWED = [
   /placeholder="https:\/\//, // example URL, not language-specific
   /^\s+Website\s*$/, // hidden honeypot label, never shown to people
